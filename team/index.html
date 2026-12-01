@@ -4,7 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Our Team | AM International Group</title>
+    <meta name="description" content="Meet the leadership behind AM International Group — a digital services agency in Stockholm helping businesses build websites, SEO and AI optimisation." />
     <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="canonical" href="https://am-internationalgroup.com/team" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Our Team | AM International Group" />
+    <meta property="og:description" content="Meet the leadership behind AM International Group — a digital services agency in Stockholm." />
+    <meta property="og:url" content="https://am-internationalgroup.com/team" />
+    <meta property="og:image" content="https://am-internationalgroup.com/favicon.png" />
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -200,6 +209,18 @@
             transform: translateY(-3px);
         }
 
+        .team-cta {
+            text-align: center;
+            padding: 40px 0 80px;
+        }
+        .team-cta p {
+            color: var(--text-muted);
+            max-width: 560px;
+            margin: 0 auto 24px;
+            font-weight: 300;
+            line-height: 1.8;
+        }
+
         @media (max-width: 868px) {
             .team-grid {
                 grid-template-columns: 1fr;
@@ -235,13 +256,13 @@
                 <span>AM<span style="font-weight:300;color:var(--text-muted);font-size:0.7rem;display:block;letter-spacing:1px;font-family:'Inter',sans-serif;">INTERNATIONAL GROUP</span></span>
             </a>
             <ul class="nav-links" id="navLinks">
-                <li><a href="/about">About</a></li>
-                <li><a href="/team">Team</a></li>
-                <li><a href="/#companies">Companies</a></li>
-                <li><a href="/investments">Investments</a></li>
-                <li><a href="/energy">Energy</a></li>
+                <li><a href="/about">About Us</a></li>
+                <li><a href="/website-development">Website Development</a></li>
+                <li><a href="/seo-aio">SEO &amp; AIO</a></li>
+                <li><a href="/digital-footprint">Digital Footprint</a></li>
+                <li><a href="/portfolio">Portfolio</a></li>
                 <li class="nav-cta">
-                    <a href="/partner" class="btn-primary" style="padding:10px 24px;font-size:0.85rem;">Partner With Us</a>
+                    <a href="/contact" class="btn-primary" style="padding:10px 24px;font-size:0.85rem;">Contact</a>
                 </li>
             </ul>
             <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
@@ -256,10 +277,10 @@
         <div class="hero-ring"></div>
         <div class="hero-content" style="position:relative;z-index:2;">
             <div class="subtitle">Our Leadership</div>
-            <h1>Building the Future, Together</h1>
+            <h1>Building Digital Presence, Together</h1>
             <p>
-                Meet the experienced co-founders of AM International Group’s Abdisamad & Mohamud vision across East Africa,
-                Europe, and the Gulf region.
+                Meet the co-founders behind AM International Group — a digital services agency
+                helping businesses build, optimise and grow their online presence from Stockholm.
             </p>
         </div>
     </section>
@@ -268,41 +289,43 @@
     <section class="team-section">
         <div class="container">
             <div class="team-grid">
-                <!-- CEO Card -->
-                <div class="team-card">
-                    <div class="avatar"><i class="fas fa-user-circle"></i></div>
-                    <div class="name">Abdisamad Mohammed</div>
-                    <div class="title">CEO &amp; Development Lead</div>
-                    <div class="location"><i class="fas fa-map-pin"></i> Garwoe, Somalia</div>
-                    <div class="bio">
-                        With over 15 years of experience in project management and building developments,
-                        Abdisamad leads AM International Group with a clear vision for East Africa’s
-                        economic transformation. His expertise spans large-scale infrastructure,
-                        real estate, and strategic partnerships across the region.
-                    </div>
-                    <div class="social">
-                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
-                    </div>
-                </div>
-
                 <!-- Mohamud Card -->
                 <div class="team-card">
                     <div class="avatar"><i class="fas fa-user-circle"></i></div>
                     <div class="name">Mohamud Yassin Osman</div>
-                    <div class="title">CEO &amp; Tech Lead</div>
+                    <div class="title">CEO &amp; Technology Lead</div>
                     <div class="location"><i class="fas fa-map-pin"></i> Stockholm, Sweden</div>
                     <div class="bio">
-                        Mohamud is a CEO & tech lead of AM International Group and serves as Tech Lead,
-                        driving the group's digital transformation and technology strategy. He brings
-                        extensive expertise in AI, smart infrastructure, and cross-border trade
-                        platforms, connecting European and East African markets for sustainable growth.
+                        Responsible for technology strategy, website development, technical delivery
+                        and digital solutions across all client projects.
                     </div>
                     <div class="social">
-                        <a href="https://www.linkedin.com/in/ifmosa/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://www.linkedin.com/in/ifmosa/" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
                     </div>
                 </div>
+
+                <!-- Abdisamad Card -->
+                <div class="team-card">
+                    <div class="avatar"><i class="fas fa-user-circle"></i></div>
+                    <div class="name">Abdisamad Mohammed</div>
+                    <div class="title">Sales Director &amp; Business Development</div>
+                    <div class="location"><i class="fas fa-map-pin"></i> Stockholm, Sweden</div>
+                    <div class="bio">
+                        Responsible for customer acquisition, sales development, commercial
+                        relationships and business partnerships.
+                    </div>
+                    <div class="social">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="team-cta">
+                <p>
+                    Want to work with us? Let's discuss how we can help your business build a
+                    stronger digital presence.
+                </p>
+                <a href="/contact" class="btn-primary">Get in Touch</a>
             </div>
         </div>
     </section>
@@ -313,16 +336,16 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <img src="/favicon.png" alt="AM International Group" />
-                    <div class="tagline">"Building Businesses For Tomorrow"</div>
+                    <div class="tagline">Building Businesses For Tomorrow</div>
                     <p style="max-width:300px;">
-                        AM International Group is a diversified business group investing across
-                        construction, real estate, energy, food supply, and strategic partnerships.
+                        A digital services group helping businesses build, optimise and strengthen
+                        their online presence through professional websites, SEO and AI optimisation.
                     </p>
                     <div class="footer-social">
-                        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
-                        <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
 
@@ -330,21 +353,20 @@
                     <h4>Company</h4>
                     <ul>
                         <li><a href="/">Home</a></li>
-                        <li><a href="/about">About</a></li>
+                        <li><a href="/about">About Us</a></li>
                         <li><a href="/team">Team</a></li>
-                        <li><a href="/#companies">Companies</a></li>
-                        <li><a href="/investments">Investments</a></li>
-                        <li><a href="/partner">Partner With Us</a></li>
+                        <li><a href="/portfolio">Portfolio</a></li>
                         <li><a href="/contact">Contact</a></li>
                     </ul>
                 </div>
 
                 <div class="footer-col">
-                    <h4>Industries</h4>
+                    <h4>Services</h4>
                     <ul>
-                        <li><a href="/am-construction">Construction</a></li>
-                        <li><a href="/am-realestate">Real Estate</a></li>
-                        <li><a href="/am-food-supply">Food &amp; Supply</a></li>
+                        <li><a href="/website-development">Website Development</a></li>
+                        <li><a href="/seo-aio">SEO &amp; AIO</a></li>
+                        <li><a href="/digital-footprint">Digital Footprint</a></li>
+                        <li><a href="/am-marketing">AM Marketing</a></li>
                     </ul>
                 </div>
 
@@ -353,7 +375,7 @@
                     <ul>
                         <li><a href="mailto:info@am-internationalgroup.com"><i class="fas fa-envelope" style="width:20px;"></i> info@am-internationalgroup.com</a></li>
                         <li><a href="tel:+447943146345"><i class="fas fa-phone" style="width:20px;"></i> +44 7943 146345</a></li>
-                        <li><a href="#"><i class="fas fa-map-pin" style="width:20px;"></i> London, United Kingdom</a></li>
+                        <li><span style="color:var(--text-muted);font-size:0.9rem;"><i class="fas fa-map-pin" style="width:20px;"></i> Stockholm, Sweden</span></li>
                     </ul>
                 </div>
             </div>
@@ -363,7 +385,6 @@
                 <div class="legal">
                     <a href="/privacy">Privacy Policy</a>
                     <a href="/terms">Terms of Service</a>
-                    <a href="/cookies">Cookie Policy</a>
                 </div>
             </div>
         </div>
