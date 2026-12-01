@@ -200,6 +200,7 @@
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 16px;
+            align-items: end;
         }
 
         /* labels — bright white for contrast */
@@ -215,8 +216,16 @@
             color: #fff;
         }
 
-        /* required asterisks — lighter red so they're visible on dark bg */
-        .p-form label span { color: #ff6b81; }
+        /* label text + asterisk stay on one line as a single flex item */
+        .p-form .lbl {
+            display: block;
+            line-height: 1.2;
+        }
+        .p-form .req {
+            color: #ff6b81;
+            font-weight: 700;
+            margin-left: 2px;
+        }
 
         /* inputs — pure white typed text */
         .p-form input,
@@ -416,28 +425,28 @@
 
                         <div class="form-row">
                             <label>
-                                Full Name <span>*</span>
+                                <span class="lbl">Full Name <b class="req">*</b></span>
                                 <input type="text" name="name" required placeholder="Your full name" autocomplete="name" />
                             </label>
                             <label>
-                                Company
+                                <span class="lbl">Company</span>
                                 <input type="text" name="company" placeholder="Your company (optional)" autocomplete="organization" />
                             </label>
                         </div>
 
                         <div class="form-row">
                             <label>
-                                Email <span>*</span>
+                                <span class="lbl">Email <b class="req">*</b></span>
                                 <input type="email" name="email" required placeholder="you@company.com" autocomplete="email" />
                             </label>
                             <label>
-                                Phone
+                                <span class="lbl">Phone</span>
                                 <input type="tel" name="phone" placeholder="+46 ..." autocomplete="tel" />
                             </label>
                         </div>
 
                         <label>
-                            Service You Need <span>*</span>
+                            <span class="lbl">Service You Need <b class="req">*</b></span>
                             <select name="service" required>
                                 <option value="" disabled selected>Select one…</option>
                                 <option value="Website Design &amp; Development">Website Design &amp; Development</option>
@@ -452,7 +461,7 @@
                         </label>
 
                         <label>
-                            Message <span>*</span>
+                            <span class="lbl">Message <b class="req">*</b></span>
                             <textarea name="message" required placeholder="Tell us about your business, your goals and what you'd like help with…"></textarea>
                         </label>
 
