@@ -9,7 +9,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="stylesheet" href="/style.css" />
 
@@ -59,8 +59,8 @@
         }
         .page-hero h1 {
             font-size: clamp(2.6rem, 5.5vw, 4.2rem);
-            font-weight: 900;
-            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+            font-family: 'DM Serif Display', Georgia, serif;
             background: linear-gradient(135deg, #FFFFFF 30%, var(--silver-light) 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -93,9 +93,9 @@
             border-bottom: 1px solid rgba(192, 192, 192, 0.08);
         }
         .hero-metrics .metric .number {
-            font-family: 'Playfair Display', serif;
+            font-family: 'DM Serif Display', Georgia, serif;
             font-size: 1.8rem;
-            font-weight: 800;
+            font-weight: 400;
             color: var(--silver);
         }
         .hero-metrics .metric .label {
@@ -117,7 +117,7 @@
             background: radial-gradient(ellipse at 70% 30%, rgba(122, 0, 25, 0.04), transparent 60%);
         }
         .section-label {
-            font-family: 'Inter', sans-serif;
+            font-family: 'DM Sans', sans-serif;
             font-size: 0.75rem;
             font-weight: 600;
             color: var(--silver);
@@ -127,9 +127,9 @@
             opacity: 0.5;
         }
         .content-section h2 {
-            font-family: 'Playfair Display', serif;
+            font-family: 'DM Serif Display', Georgia, serif;
             font-size: clamp(2rem, 3.2vw, 2.6rem);
-            font-weight: 800;
+            font-weight: 400;
             background: linear-gradient(135deg, #fff 40%, var(--silver-light) 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -211,9 +211,9 @@
             color: var(--silver-light);
         }
         .service-card h3 {
-            font-family: 'Playfair Display', serif;
+            font-family: 'DM Serif Display', Georgia, serif;
             font-size: 1.5rem;
-            font-weight: 700;
+            font-weight: 400;
             color: #fff;
             margin-bottom: 8px;
             line-height: 1.25;
@@ -269,18 +269,18 @@
         }
         .process-step::before {
             content: "0" counter(step);
-            font-family: 'Playfair Display', serif;
+            font-family: 'DM Serif Display', Georgia, serif;
             font-size: 0.9rem;
-            font-weight: 700;
+            font-weight: 400;
             color: var(--primary-light);
             letter-spacing: 0.15em;
             display: block;
             margin-bottom: 10px;
         }
         .process-step h4 {
-            font-family: 'Playfair Display', serif;
+            font-family: 'DM Serif Display', Georgia, serif;
             font-size: 1.15rem;
-            font-weight: 700;
+            font-weight: 400;
             color: #fff;
             margin-bottom: 4px;
         }
@@ -325,9 +325,9 @@
             color: var(--silver);
         }
         .why-item h4 {
-            font-family: 'Playfair Display', serif;
+            font-family: 'DM Serif Display', Georgia, serif;
             font-size: 1.15rem;
-            font-weight: 700;
+            font-weight: 400;
             color: #fff;
             margin-bottom: 4px;
         }
@@ -349,9 +349,9 @@
         }
         .final-cta .section-label { margin-bottom: 12px; }
         .final-cta h2 {
-            font-family: 'Playfair Display', serif;
+            font-family: 'DM Serif Display', Georgia, serif;
             font-size: clamp(2.2rem, 4.5vw, 3.4rem);
-            font-weight: 900;
+            font-weight: 400;
             background: linear-gradient(135deg, #FFFFFF 30%, var(--silver-light) 70%, var(--silver) 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -400,15 +400,16 @@
         <div class="container nav-wrapper">
             <a href="/" class="nav-logo">
                 <img src="/favicon.png" alt="AM International Group" />
-                <span>AM<span style="font-weight:300;color:var(--text-muted);font-size:0.7rem;display:block;letter-spacing:1px;font-family:'Inter',sans-serif;">INTERNATIONAL GROUP</span></span>
+                <span>AM<span style="font-weight:300;color:var(--text-muted);font-size:0.7rem;display:block;letter-spacing:1px;font-family:'DM Sans',sans-serif;">INTERNATIONAL GROUP</span></span>
             </a>
             <ul class="nav-links" id="navLinks">
-                <li><a href="/about">About</a></li>
-                <li><a href="/#companies">Companies</a></li>
-                <li><a href="/investments">Investments</a></li>
-                <li><a href="/energy">Energy</a></li>
+                <li><a href="/about">About Us</a></li>
+                <li><a href="/website-development">Website Development</a></li>
+                <li><a href="/seo-aio">SEO &amp; AIO</a></li>
+                <li><a href="/digital-footprint">Digital Footprint</a></li>
+                <li><a href="/portfolio">Portfolio</a></li>
                 <li class="nav-cta">
-                    <a href="/partner" class="btn-primary" style="padding:10px 24px;font-size:0.85rem;">Partner With Us</a>
+                    <a href="/contact" class="btn-primary" style="padding:10px 24px;font-size:0.85rem;">Contact</a>
                 </li>
             </ul>
             <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
@@ -443,7 +444,7 @@
                 </div>
             </div>
             <div class="btn-group" style="justify-content:center;">
-                <a href="/partner" class="btn-primary">Start a Project</a>
+                <a href="/contact" class="btn-primary">Start a Project</a>
                 <a href="#services" class="btn-secondary">See What We Do</a>
             </div>
         </div>
@@ -603,10 +604,10 @@
                     </div>
                 </div>
                 <div class="why-item">
-                    <div class="why-icon"><i class="fas fa-globe-africa"></i></div>
+                    <div class="why-icon"><i class="fas fa-globe"></i></div>
                     <div>
                         <h4>Local + Global Perspective</h4>
-                        <p>Rooted in East African markets, fluent in international standards and platforms.</p>
+                        <p>Rooted in Stockholm, fluent in international standards and platforms.</p>
                     </div>
                 </div>
                 <div class="why-item">
@@ -633,7 +634,7 @@
             <p>
                 We are a strong fit for companies in construction, real estate, food and agriculture,
                 energy, professional services, and consumer products — especially those operating in
-                or connected to East African markets.
+                or connected to European and East African markets.
             </p>
             <p>
                 If you already have a website, social presence, or ad account and want to take it to
@@ -653,7 +654,7 @@
                 website, social, ads, or all three — and a realistic timeline and cost.
             </p>
             <div class="btn-group">
-                <a href="/partner" class="btn-primary">Start the Conversation</a>
+                <a href="/contact" class="btn-primary">Start the Conversation</a>
                 <a href="/" class="btn-secondary">Back to Home</a>
             </div>
         </div>
@@ -665,38 +666,35 @@
             <div class="footer-grid">
                 <div class="footer-brand">
                     <img src="/favicon.png" alt="AM International Group" />
-                    <div class="tagline">"Building Businesses For Tomorrow"</div>
+                    <div class="tagline">Building Businesses For Tomorrow</div>
                     <p style="max-width:300px;">
-                        AM International Group is a diversified business group investing across
-                        construction, real estate, food supply, energy, digital and strategic partnerships.
+                        A digital services group helping businesses build, optimise and strengthen
+                        their online presence through professional websites, SEO and AI optimisation.
                     </p>
                     <div class="footer-social">
-                        <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="https://twitter.com" target="_blank"><i class="fab fa-x-twitter"></i></a>
-                        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
                 <div class="footer-col">
                     <h4>Company</h4>
                     <ul>
-                        <li><a href="/about">About</a></li>
-                        <li><a href="/#companies">Companies</a></li>
-                        <li><a href="/investments">Investments</a></li>
-                        <li><a href="/careers">Careers</a></li>
-                        <li><a href="/partner">Partner</a></li>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about">About Us</a></li>
+                        <li><a href="/team">Team</a></li>
+                        <li><a href="/portfolio">Portfolio</a></li>
+                        <li><a href="/contact">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
-                    <h4>Industries</h4>
+                    <h4>Services</h4>
                     <ul>
-                        <li><a href="/am-construction">Construction</a></li>
-                        <li><a href="/am-realestate">Real Estate</a></li>
-                        <li><a href="/am-food-supply">Food &amp; Supply</a></li>
-                        <li><a href="/energy">Energy</a></li>
-                        <li><a href="/am-sports-agency">Sports Agency</a></li>
-                        <li><a href="/am-manpower">Manpower</a></li>
-                        <li><a href="/am-digital">Digital</a></li>
+                        <li><a href="/website-development">Website Development</a></li>
+                        <li><a href="/seo-aio">SEO &amp; AIO</a></li>
+                        <li><a href="/digital-footprint">Digital Footprint</a></li>
+                        <li><a href="/am-digital">AM Digital</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
@@ -704,7 +702,7 @@
                     <ul>
                         <li><a href="mailto:info@am-internationalgroup.com"><i class="fas fa-envelope" style="width:20px;"></i> info@am-internationalgroup.com</a></li>
                         <li><a href="tel:+447943146345"><i class="fas fa-phone" style="width:20px;"></i> +44 7943 146345</a></li>
-                        <li><a href="#"><i class="fas fa-map-pin" style="width:20px;"></i> London, United Kingdom</a></li>
+                        <li><span style="color:var(--text-muted);font-size:0.9rem;"><i class="fas fa-map-pin" style="width:20px;"></i> Stockholm, Sweden</span></li>
                     </ul>
                 </div>
             </div>
